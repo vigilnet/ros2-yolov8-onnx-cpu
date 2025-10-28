@@ -1,0 +1,153 @@
+[0.203s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/usr/bin/colcon', 'build'][0m
+[0.204s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7736f1cc1810>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7736f1e3e7a0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7736f1e3e7a0>>, mixin_verb=('build',))[0m
+[0.416s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[0.417s] [34mcolcon.colcon_metadata.package_discovery.colcon_meta[0m [1;30mINFO[0m Using configuration from '/root/.colcon/metadata/default/Gazebo.meta'
+[0.417s] [34mcolcon.colcon_metadata.package_discovery.colcon_meta[0m [1;30mINFO[0m Using configuration from '/root/.colcon/metadata/default/fastdds.meta'
+[0.417s] [34mcolcon.colcon_metadata.package_discovery.colcon_meta[0m [1;30mINFO[0m Using configuration from '/root/.colcon/metadata/default/fastrtps.meta'
+[0.417s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[0.417s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[0.418s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[0.418s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[0.418s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[0.418s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/home/ros/workspace/ros_yolo8_onnx'
+[0.418s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.418s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[0.418s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[0.418s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[0.418s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[0.418s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[0.418s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[0.418s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[0.418s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[0.429s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[0.429s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[0.429s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[0.429s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[0.429s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[0.429s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.429s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[0.429s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[0.429s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.429s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore'
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore_ament_install'
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_pkg']
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_pkg'
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_meta']
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_meta'
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ros']
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ros'
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['cmake', 'python']
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'cmake'
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python'
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['python_setup_py']
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python_setup_py'
+[0.430s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/yolo_inference_node) by extensions ['ignore', 'ignore_ament_install']
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/yolo_inference_node) by extension 'ignore'
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/yolo_inference_node) by extension 'ignore_ament_install'
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/yolo_inference_node) by extensions ['colcon_pkg']
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/yolo_inference_node) by extension 'colcon_pkg'
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/yolo_inference_node) by extensions ['colcon_meta']
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/yolo_inference_node) by extension 'colcon_meta'
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/yolo_inference_node) by extensions ['ros']
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/yolo_inference_node) by extension 'ros'
+[0.433s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/yolo_inference_node' with type 'ros.ament_cmake' and name 'yolo_inference_node'[0m
+[0.433s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[0.433s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[0.433s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[0.433s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[0.433s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[0.453s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'yolo_inference_node' build argument 'cmake_args' from command line to 'None'
+[0.454s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'yolo_inference_node' build argument 'cmake_target' from command line to 'None'
+[0.454s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'yolo_inference_node' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.454s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'yolo_inference_node' build argument 'cmake_clean_cache' from command line to 'False'
+[0.454s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'yolo_inference_node' build argument 'cmake_clean_first' from command line to 'False'
+[0.454s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'yolo_inference_node' build argument 'cmake_force_configure' from command line to 'False'
+[0.454s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'yolo_inference_node' build argument 'ament_cmake_args' from command line to 'None'
+[0.454s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'yolo_inference_node' build argument 'catkin_cmake_args' from command line to 'None'
+[0.454s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'yolo_inference_node' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.454s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'yolo_inference_node' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node', 'merge_install': False, 'path': '/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node', 'symlink_install': False, 'test_result_base': None}[0m
+[0.454s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[0.455s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[0.455s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node' with build type 'ament_cmake'
+[0.455s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node'
+[0.459s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.460s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.460s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.462s] [34mcolcon.colcon_ros.prefix_path.ament[0m [1;30mWARNING[0m [33mThe path '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node' in the environment variable AMENT_PREFIX_PATH doesn't exist[0m
+[0.462s] [34mcolcon.colcon_ros.prefix_path.catkin[0m [1;30mWARNING[0m [33mThe path '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node' in the environment variable CMAKE_PREFIX_PATH doesn't exist[0m
+[0.477s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node -DCMAKE_INSTALL_PREFIX=/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node[0m
+[1.886s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node -DCMAKE_INSTALL_PREFIX=/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node[0m
+[1.889s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node -- -j8 -l8[0m
+[8.160s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node -- -j8 -l8[0m
+[8.174s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node[0m
+[8.392s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(yolo_inference_node)
+[8.393s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node[0m
+[8.395s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node' for CMake module files
+[8.395s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node' for CMake config files
+[8.396s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('yolo_inference_node', 'cmake_prefix_path')
+[8.396s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/hook/cmake_prefix_path.ps1'
+[8.398s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/hook/cmake_prefix_path.dsv'
+[8.399s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/hook/cmake_prefix_path.sh'
+[8.401s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/lib'
+[8.401s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('yolo_inference_node', 'ld_library_path_lib')
+[8.401s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/hook/ld_library_path_lib.ps1'
+[8.401s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/hook/ld_library_path_lib.dsv'
+[8.402s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/hook/ld_library_path_lib.sh'
+[8.402s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/bin'
+[8.402s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/lib/pkgconfig/yolo_inference_node.pc'
+[8.403s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/lib/python3.10/site-packages'
+[8.403s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/bin'
+[8.403s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/package.ps1'
+[8.404s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/package.dsv'
+[8.405s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/package.sh'
+[8.507s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/package.bash'
+[8.508s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/package.zsh'
+[8.509s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/colcon-core/packages/yolo_inference_node)
+[8.510s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(yolo_inference_node)
+[8.510s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node' for CMake module files
+[8.511s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node' for CMake config files
+[8.511s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('yolo_inference_node', 'cmake_prefix_path')
+[8.511s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/hook/cmake_prefix_path.ps1'
+[8.512s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/hook/cmake_prefix_path.dsv'
+[8.512s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/hook/cmake_prefix_path.sh'
+[8.513s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/lib'
+[8.513s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('yolo_inference_node', 'ld_library_path_lib')
+[8.513s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/hook/ld_library_path_lib.ps1'
+[8.514s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/hook/ld_library_path_lib.dsv'
+[8.514s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/hook/ld_library_path_lib.sh'
+[8.514s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/bin'
+[8.514s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/lib/pkgconfig/yolo_inference_node.pc'
+[8.514s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/lib/python3.10/site-packages'
+[8.515s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/bin'
+[8.515s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/package.ps1'
+[8.516s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/package.dsv'
+[8.516s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/package.sh'
+[8.517s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/package.bash'
+[8.517s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/package.zsh'
+[8.517s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/colcon-core/packages/yolo_inference_node)
+[8.518s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[8.518s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[8.518s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[8.518s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[8.543s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[8.543s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[8.543s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[8.543s] [34mcolcon.colcon_notification.desktop_notification[0m [1;30mINFO[0m Sending desktop notification using 'notify2'
+[8.547s] [34mcolcon.colcon_notification.desktop_notification.notify2[0m [1;30mDEBUG[0m [32mFailed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message[0m
+[8.547s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[8.548s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/ros/workspace/ros_yolo8_onnx/install/local_setup.ps1'
+[8.550s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/ros/workspace/ros_yolo8_onnx/install/_local_setup_util_ps1.py'
+[8.551s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/ros/workspace/ros_yolo8_onnx/install/setup.ps1'
+[8.552s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/ros/workspace/ros_yolo8_onnx/install/local_setup.sh'
+[8.552s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/ros/workspace/ros_yolo8_onnx/install/_local_setup_util_sh.py'
+[8.553s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/ros/workspace/ros_yolo8_onnx/install/setup.sh'
+[8.554s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/ros/workspace/ros_yolo8_onnx/install/local_setup.bash'
+[8.554s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/ros/workspace/ros_yolo8_onnx/install/setup.bash'
+[8.555s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/ros/workspace/ros_yolo8_onnx/install/local_setup.zsh'
+[8.555s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/ros/workspace/ros_yolo8_onnx/install/setup.zsh'

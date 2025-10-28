@@ -1,0 +1,192 @@
+[0.000000] (-) TimerEvent: {}
+[0.000495] (yolo_inference_node) JobQueued: {'identifier': 'yolo_inference_node', 'dependencies': OrderedDict()}
+[0.000554] (yolo_inference_node) JobStarted: {'identifier': 'yolo_inference_node'}
+[0.017153] (yolo_inference_node) JobProgress: {'identifier': 'yolo_inference_node', 'progress': 'cmake'}
+[0.019522] (yolo_inference_node) Command: {'cmd': ['/usr/bin/cmake', '/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node', '-DCMAKE_INSTALL_PREFIX=/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node'], 'cwd': '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node', 'env': OrderedDict([('HOSTNAME', 'docker-desktop'), ('GIT_ASKPASS', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.105.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-9ff77d24-b95e-4a76-879e-d754d16eedb7.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/home/ros/workspace/ros_yolo8_onnx/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-873d2c22-851c-42e1-8470-28364742b4f7.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('REMOTE_CONTAINERS_SOCKETS', '["/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-29c9c0e00a.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node:/opt/ros/humble')]), 'shell': False}
+[0.099484] (-) TimerEvent: {}
+[0.135052] (yolo_inference_node) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199560] (-) TimerEvent: {}
+[0.206803] (yolo_inference_node) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.214945] (yolo_inference_node) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.297365] (yolo_inference_node) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.299620] (-) TimerEvent: {}
+[0.303021] (yolo_inference_node) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.303299] (yolo_inference_node) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.303605] (yolo_inference_node) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.306548] (yolo_inference_node) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.399759] (-) TimerEvent: {}
+[0.412483] (yolo_inference_node) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.418081] (yolo_inference_node) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.418385] (yolo_inference_node) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.418715] (yolo_inference_node) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.422306] (yolo_inference_node) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.499877] (-) TimerEvent: {}
+[0.569402] (yolo_inference_node) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.599964] (-) TimerEvent: {}
+[0.664188] (yolo_inference_node) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.700097] (-) TimerEvent: {}
+[0.708392] (yolo_inference_node) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.713914] (yolo_inference_node) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.723332] (yolo_inference_node) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.735485] (yolo_inference_node) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.751949] (yolo_inference_node) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.797595] (yolo_inference_node) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.800162] (-) TimerEvent: {}
+[0.800479] (yolo_inference_node) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.900340] (-) TimerEvent: {}
+[0.916831] (yolo_inference_node) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.953892] (yolo_inference_node) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.000447] (-) TimerEvent: {}
+[1.007906] (yolo_inference_node) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.018523] (yolo_inference_node) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.100514] (-) TimerEvent: {}
+[1.107389] (yolo_inference_node) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.107912] (yolo_inference_node) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.197690] (yolo_inference_node) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.198708] (yolo_inference_node) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.200593] (-) TimerEvent: {}
+[1.253207] (yolo_inference_node) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.5.4") \n'}
+[1.255345] (yolo_inference_node) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.283524] (yolo_inference_node) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[1.285226] (yolo_inference_node) StdoutLine: {'line': b'-- Using ONNX Runtime from: /home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/onnxruntime-linux-x64-1.23.1\n'}
+[1.287903] (yolo_inference_node) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.300670] (-) TimerEvent: {}
+[1.375864] (yolo_inference_node) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.376212] (yolo_inference_node) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/include;/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/onnxruntime-linux-x64-1.23.1/include\n'}
+[1.376339] (yolo_inference_node) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.379638] (yolo_inference_node) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.384858] (yolo_inference_node) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.385082] (yolo_inference_node) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.386174] (yolo_inference_node) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.388179] (yolo_inference_node) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.400773] (-) TimerEvent: {}
+[1.412419] (yolo_inference_node) StdoutLine: {'line': b'-- Generating done\n'}
+[1.418090] (yolo_inference_node) StdoutLine: {'line': b'-- Build files have been written to: /home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node\n'}
+[1.430882] (yolo_inference_node) CommandEnded: {'returncode': 0}
+[1.432831] (yolo_inference_node) JobProgress: {'identifier': 'yolo_inference_node', 'progress': 'build'}
+[1.433064] (yolo_inference_node) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node', '--', '-j8', '-l8'], 'cwd': '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node', 'env': OrderedDict([('HOSTNAME', 'docker-desktop'), ('GIT_ASKPASS', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.105.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-9ff77d24-b95e-4a76-879e-d754d16eedb7.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/home/ros/workspace/ros_yolo8_onnx/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-873d2c22-851c-42e1-8470-28364742b4f7.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('REMOTE_CONTAINERS_SOCKETS', '["/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-29c9c0e00a.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node:/opt/ros/humble')]), 'shell': False}
+[1.500887] (-) TimerEvent: {}
+[1.502713] (yolo_inference_node) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/yolo_ros2_node.dir/src/inference.cpp.o\x1b[0m\n'}
+[1.502931] (yolo_inference_node) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/yolo_ros2_node.dir/src/yolo_ros2_node.cpp.o\x1b[0m\n'}
+[1.600952] (-) TimerEvent: {}
+[1.701323] (-) TimerEvent: {}
+[1.801695] (-) TimerEvent: {}
+[1.902075] (-) TimerEvent: {}
+[2.002476] (-) TimerEvent: {}
+[2.102835] (-) TimerEvent: {}
+[2.203211] (-) TimerEvent: {}
+[2.303603] (-) TimerEvent: {}
+[2.404083] (-) TimerEvent: {}
+[2.504529] (-) TimerEvent: {}
+[2.604960] (-) TimerEvent: {}
+[2.705376] (-) TimerEvent: {}
+[2.805771] (-) TimerEvent: {}
+[2.906166] (-) TimerEvent: {}
+[3.006590] (-) TimerEvent: {}
+[3.107004] (-) TimerEvent: {}
+[3.207426] (-) TimerEvent: {}
+[3.307888] (-) TimerEvent: {}
+[3.408538] (-) TimerEvent: {}
+[3.429607] (yolo_inference_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kchar* YOLO_V8::PreProcess(cv::Mat&, std::vector<int>, cv::Mat&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.429949] (yolo_inference_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:59:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kenumeration value \xe2\x80\x98\x1b[01m\x1b[KYOLO_CLS_HALF\x1b[m\x1b[K\xe2\x80\x99 not handled in switch [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wswitch\x07-Wswitch\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.430053] (yolo_inference_node) StderrLine: {'line': b'   59 |     switch \x1b[01;35m\x1b[K(\x1b[m\x1b[KmodelType)\n'}
+[3.430119] (yolo_inference_node) StderrLine: {'line': b'      |            \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[3.433652] (yolo_inference_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kchar* YOLO_V8::CreateSession(DL_INIT_PARAM&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.434015] (yolo_inference_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:102:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids converting a string constant to \xe2\x80\x98\x1b[01m\x1b[Kchar*\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wwrite-strings\x07-Wwrite-strings\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.434130] (yolo_inference_node) StderrLine: {'line': b'  102 |         Ret = \x1b[01;35m\x1b[K"[YOLO_V8]:Your model path is error.Change your model path without chinese characters."\x1b[m\x1b[K;\n'}
+[3.434239] (yolo_inference_node) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.436046] (yolo_inference_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:166:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids converting a string constant to \xe2\x80\x98\x1b[01m\x1b[Kchar*\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wwrite-strings\x07-Wwrite-strings\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.436291] (yolo_inference_node) StderrLine: {'line': b'  166 |         return \x1b[01;35m\x1b[K"[YOLO_V8]:Create session failed."\x1b[m\x1b[K;\n'}
+[3.436431] (yolo_inference_node) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.508694] (-) TimerEvent: {}
+[3.596081] (yolo_inference_node) StderrLine: {'line': b'/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kchar* YOLO_V8::TensorProcess(clock_t&, cv::Mat&, N&, std::vector<long int>&, std::vector<_DL_RESULT>&) [with N = float*; clock_t = long int]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.596348] (yolo_inference_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:185:22:\x1b[m\x1b[K   required from here\n'}
+[3.596478] (yolo_inference_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:278:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.596538] (yolo_inference_node) StderrLine: {'line': b'  278 |         for (int i = 0; \x1b[01;35m\x1b[Ki < nmsResult.size()\x1b[m\x1b[K; ++i)\n'}
+[3.596604] (yolo_inference_node) StderrLine: {'line': b'      |                         \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.597378] (yolo_inference_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:320:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::__cxx11::basic_string<char> >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.597502] (yolo_inference_node) StderrLine: {'line': b'  320 |         for (int i = 0; \x1b[01;35m\x1b[Ki < this->classes.size()\x1b[m\x1b[K; i++)\n'}
+[3.597558] (yolo_inference_node) StderrLine: {'line': b'      |                         \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.597887] (yolo_inference_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:202:61:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KiImg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.598016] (yolo_inference_node) StderrLine: {'line': b'  202 | char* YOLO_V8::TensorProcess(clock_t& starttime_1, \x1b[01;35m\x1b[Kcv::Mat& iImg\x1b[m\x1b[K, N& blob, std::vector<int64_t>& inputNodeDims,\n'}
+[3.598111] (yolo_inference_node) StderrLine: {'line': b'      |                                                    \x1b[01;35m\x1b[K~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[3.608826] (-) TimerEvent: {}
+[3.709242] (-) TimerEvent: {}
+[3.809611] (-) TimerEvent: {}
+[3.909969] (-) TimerEvent: {}
+[4.010385] (-) TimerEvent: {}
+[4.110801] (-) TimerEvent: {}
+[4.211243] (-) TimerEvent: {}
+[4.311655] (-) TimerEvent: {}
+[4.412069] (-) TimerEvent: {}
+[4.512498] (-) TimerEvent: {}
+[4.612959] (-) TimerEvent: {}
+[4.713312] (-) TimerEvent: {}
+[4.813729] (-) TimerEvent: {}
+[4.914107] (-) TimerEvent: {}
+[5.014482] (-) TimerEvent: {}
+[5.114828] (-) TimerEvent: {}
+[5.215177] (-) TimerEvent: {}
+[5.315583] (-) TimerEvent: {}
+[5.416057] (-) TimerEvent: {}
+[5.516438] (-) TimerEvent: {}
+[5.616799] (-) TimerEvent: {}
+[5.717211] (-) TimerEvent: {}
+[5.817600] (-) TimerEvent: {}
+[5.917976] (-) TimerEvent: {}
+[6.018309] (-) TimerEvent: {}
+[6.118751] (-) TimerEvent: {}
+[6.219115] (-) TimerEvent: {}
+[6.319502] (-) TimerEvent: {}
+[6.419897] (-) TimerEvent: {}
+[6.520255] (-) TimerEvent: {}
+[6.620656] (-) TimerEvent: {}
+[6.721049] (-) TimerEvent: {}
+[6.821484] (-) TimerEvent: {}
+[6.921915] (-) TimerEvent: {}
+[7.022357] (-) TimerEvent: {}
+[7.122701] (-) TimerEvent: {}
+[7.141373] (yolo_inference_node) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable yolo_ros2_node\x1b[0m\n'}
+[7.222792] (-) TimerEvent: {}
+[7.323216] (-) TimerEvent: {}
+[7.423537] (-) TimerEvent: {}
+[7.523939] (-) TimerEvent: {}
+[7.624340] (-) TimerEvent: {}
+[7.688799] (yolo_inference_node) StdoutLine: {'line': b'[100%] Built target yolo_ros2_node\n'}
+[7.705148] (yolo_inference_node) CommandEnded: {'returncode': 0}
+[7.706289] (yolo_inference_node) JobProgress: {'identifier': 'yolo_inference_node', 'progress': 'install'}
+[7.717641] (yolo_inference_node) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node'], 'cwd': '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node', 'env': OrderedDict([('HOSTNAME', 'docker-desktop'), ('GIT_ASKPASS', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.105.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-9ff77d24-b95e-4a76-879e-d754d16eedb7.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/home/ros/workspace/ros_yolo8_onnx/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-873d2c22-851c-42e1-8470-28364742b4f7.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/bin/03c265b1adee71ac88f833e065f7bb956b60550a/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('REMOTE_CONTAINERS_SOCKETS', '["/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-29c9c0e00a.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros/workspace/ros_yolo8_onnx/build/yolo_inference_node'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node:/opt/ros/humble')]), 'shell': False}
+[7.724457] (-) TimerEvent: {}
+[7.728013] (yolo_inference_node) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.729565] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/lib/yolo_inference_node/yolo_ros2_node\n'}
+[7.731895] (yolo_inference_node) StdoutLine: {'line': b'-- Set runtime path of "/home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/lib/yolo_inference_node/yolo_ros2_node" to ""\n'}
+[7.732075] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/lib/libonnxruntime.so.1.23.1\n'}
+[7.824598] (-) TimerEvent: {}
+[7.867478] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/include\n'}
+[7.868129] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/include/inference.h\n'}
+[7.868384] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/include/yolo_inference_node\n'}
+[7.868864] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/resource\n'}
+[7.870047] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/resource/yolov8n.onnx\n'}
+[7.923206] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/resource/coco.yaml\n'}
+[7.923844] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/images\n'}
+[7.924546] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/images/bus.jpg\n'}
+[7.924667] (-) TimerEvent: {}
+[7.926224] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/images/test.jpg\n'}
+[7.928841] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/ament_index/resource_index/package_run_dependencies/yolo_inference_node\n'}
+[7.929463] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/ament_index/resource_index/parent_prefix_path/yolo_inference_node\n'}
+[7.930188] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/environment/ament_prefix_path.sh\n'}
+[7.930465] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/environment/ament_prefix_path.dsv\n'}
+[7.930687] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/environment/path.sh\n'}
+[7.930921] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/environment/path.dsv\n'}
+[7.931137] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/local_setup.bash\n'}
+[7.931371] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/local_setup.sh\n'}
+[7.931588] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/local_setup.zsh\n'}
+[7.931833] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/local_setup.dsv\n'}
+[7.932071] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/package.dsv\n'}
+[7.932750] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/ament_index/resource_index/packages/yolo_inference_node\n'}
+[7.933373] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/cmake/yolo_inference_nodeConfig.cmake\n'}
+[7.933553] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/cmake/yolo_inference_nodeConfig-version.cmake\n'}
+[7.933800] (yolo_inference_node) StdoutLine: {'line': b'-- Installing: /home/ros/workspace/ros_yolo8_onnx/install/yolo_inference_node/share/yolo_inference_node/package.xml\n'}
+[7.937112] (yolo_inference_node) CommandEnded: {'returncode': 0}
+[7.961471] (yolo_inference_node) JobEnded: {'identifier': 'yolo_inference_node', 'rc': 0}
+[7.962496] (-) EventReactorShutdown: {}

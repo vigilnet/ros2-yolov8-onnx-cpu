@@ -1,0 +1,22 @@
+[01m[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:[m[K In member function ‘[01m[Kchar* YOLO_V8::PreProcess(cv::Mat&, std::vector<int>, cv::Mat&)[m[K’:
+[01m[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:59:12:[m[K [01;35m[Kwarning: [m[Kenumeration value ‘[01m[KYOLO_CLS_HALF[m[K’ not handled in switch [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wswitch-Wswitch]8;;[m[K]
+   59 |     switch [01;35m[K([m[KmodelType)
+      |            [01;35m[K^[m[K
+[01m[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:[m[K In member function ‘[01m[Kchar* YOLO_V8::CreateSession(DL_INIT_PARAM&)[m[K’:
+[01m[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:102:15:[m[K [01;35m[Kwarning: [m[KISO C++ forbids converting a string constant to ‘[01m[Kchar*[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wwrite-strings-Wwrite-strings]8;;[m[K]
+  102 |         Ret = [01;35m[K"[YOLO_V8]:Your model path is error.Change your model path without chinese characters."[m[K;
+      |               [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:166:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids converting a string constant to ‘[01m[Kchar*[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wwrite-strings-Wwrite-strings]8;;[m[K]
+  166 |         return [01;35m[K"[YOLO_V8]:Create session failed."[m[K;
+      |                [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp: In instantiation of ‘[01m[Kchar* YOLO_V8::TensorProcess(clock_t&, cv::Mat&, N&, std::vector<long int>&, std::vector<_DL_RESULT>&) [with N = float*; clock_t = long int][m[K’:
+[01m[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:185:22:[m[K   required from here
+[01m[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:278:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<int>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  278 |         for (int i = 0; [01;35m[Ki < nmsResult.size()[m[K; ++i)
+      |                         [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:320:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::__cxx11::basic_string<char> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  320 |         for (int i = 0; [01;35m[Ki < this->classes.size()[m[K; i++)
+      |                         [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros/workspace/ros_yolo8_onnx/src/yolo_inference_node/src/inference.cpp:202:61:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KiImg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  202 | char* YOLO_V8::TensorProcess(clock_t& starttime_1, [01;35m[Kcv::Mat& iImg[m[K, N& blob, std::vector<int64_t>& inputNodeDims,
+      |                                                    [01;35m[K~~~~~~~~~^~~~[m[K
